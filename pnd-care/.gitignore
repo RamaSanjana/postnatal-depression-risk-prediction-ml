@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+backend/pndcare.db
+backend/.jwt_secret
+.env
+venv/
